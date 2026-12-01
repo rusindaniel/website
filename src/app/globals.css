@@ -1,0 +1,180 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #f5f5f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 4px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.markdown {
+  overflow-wrap: break-word;
+}
+
+.markdown em, /* I know italics don't work, but I'm not using them. Thanks CSS */
+.markdown li em,
+.markdown p em {
+  font-style: italic !important;
+}
+
+.markdown a,
+.markdown li a,
+.markdown p a {
+  color: #111 !important;
+  text-decoration: underline !important;
+  text-decoration-color: #999 !important;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.markdown a:hover {
+  text-decoration-color: #000 !important;
+}
+
+.markdown ul,
+.markdown ol {
+  display: block;
+  margin: 1.25rem 0;
+  padding-left: 2rem;
+}
+
+.markdown ul {
+  list-style-type: disc !important;
+}
+
+.markdown ol {
+  list-style-type: decimal !important;
+}
+
+.markdown li {
+  display: list-item !important;
+  margin: 0.4rem 0;
+}
+
+.markdown li > p {
+  margin: 0.35rem 0;
+}
+
+.markdown strong {
+  font-weight: 700;
+  color: #111;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  color: #0a0a0f;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+.markdown h1 {
+  margin: 2.5rem 0 1.25rem;
+  font-size: 2.25rem;
+}
+
+.markdown h2 {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.75rem;
+}
+
+.markdown h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.35rem;
+}
+
+.markdown p {
+  margin: 1.25rem 0;
+}
+
+.markdown blockquote {
+  margin: 2rem 0;
+  border-left: 3px solid #111;
+  padding-left: 1.25rem;
+  color: #666;
+}
+
+.markdown hr {
+  margin: 3rem 0;
+  border: 0;
+  border-top: 1px solid #d0d0d0;
+}
+
+.markdown code {
+  padding: 0.15rem 0.35rem;
+  background: #eaeaea;
+  color: #111;
+  font-size: 0.9em;
+}
+
+.markdown pre {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid #d0d0d0;
+  background: #ebebeb;
+  padding: 1.25rem;
+  line-height: 1.6;
+}
+
+.markdown pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.markdown .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.75rem 0;
+}
