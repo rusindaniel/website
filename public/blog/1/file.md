@@ -116,4 +116,4 @@ $$
 $$
 where $\mathcal H(\Omega)$ is the space of holomorphic functions on some common codomain $\Omega$.
 
-**Note:** $\Lambda$ is always meromorphic, so it is a Cartesian product of either $\mathcal M \times \mathcal M$ or $\mathcal H \times \mathcal M$.
+**Note: $\Lambda$ is always meromorphic, so it is a Cartesian product of either $\mathcal M \times \mathcal M$ or $\mathcal H \times \mathcal M$.**

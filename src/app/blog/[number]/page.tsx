@@ -133,17 +133,19 @@ async function ArticleContent({ params }: Props) {
         {newerArticle ? (
           <Link
             href={`/blog/${newerArticle.number}`}
-            className="group border-r border-[#d0d0d0] py-6 pr-4 transition-colors hover:bg-white"
+            className="group flex items-center justify-center border-r border-[#d0d0d0] px-4 py-6 transition-colors hover:bg-white"
           >
-            <span className="block text-xs text-[#888]">
-              &lt; Previous article
-            </span>
-            <span className="mt-2 block font-semibold text-black">
-              {newerArticle.name}
-            </span>
+            <div className="min-w-0 max-w-full text-left">
+              <span className="block text-xs text-[#888]">
+                &lt; Previous article
+              </span>
+              <span className="mt-2 block font-semibold text-black">
+                {newerArticle.name}
+              </span>
+            </div>
           </Link>
         ) : (
-          <div className="border-r border-[#d0d0d0] py-6 pr-4">
+          <div className="flex flex-col justify-center border-r border-[#d0d0d0] py-6 pr-4">
             <span className="text-xs text-[#aaa]">No previous article</span>
           </div>
         )}
@@ -151,15 +153,17 @@ async function ArticleContent({ params }: Props) {
         {olderArticle ? (
           <Link
             href={`/blog/${olderArticle.number}`}
-            className="group py-6 pl-4 text-right transition-colors hover:bg-white"
+            className="group flex items-center justify-center px-4 py-6 transition-colors hover:bg-white"
           >
-            <span className="block text-xs text-[#888]">Next article &gt;</span>
-            <span className="mt-2 block font-semibold text-black">
-              {olderArticle.name}
-            </span>
+            <div className="min-w-0 max-w-full text-right">
+              <span className="block text-xs text-[#888]">Next article &gt;</span>
+              <span className="mt-2 block font-semibold text-black">
+                {olderArticle.name}
+              </span>
+            </div>
           </Link>
         ) : (
-          <div className="py-6 pl-4 text-right">
+          <div className="flex flex-col justify-center py-6 pl-4 text-right">
             <span className="text-xs text-[#aaa]">No next article</span>
           </div>
         )}
