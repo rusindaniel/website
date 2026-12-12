@@ -33,8 +33,9 @@ export default function Home() {
               Hello, I am{" "}
               <b className="font-semibold text-[#111]">Rusin Danilo</b>, or
               Daniel. I am a 15-year old (born May 25th, 2011) working on hobby
-              projects. I do low-level coding, although worked with Next.Js,
-              Typescript, etc. Mostly frontend, don't expect much functionality.
+              projects. Some hobbies are digital art and chess. I do low-level
+              coding, although worked with Next.Js, Typescript, etc. Mostly
+              frontend, don't expect much functionality.
             </p>
 
             <p>

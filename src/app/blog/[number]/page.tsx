@@ -156,7 +156,9 @@ async function ArticleContent({ params }: Props) {
             className="group flex items-center justify-center px-4 py-6 transition-colors hover:bg-white"
           >
             <div className="min-w-0 max-w-full text-right">
-              <span className="block text-xs text-[#888]">Next article &gt;</span>
+              <span className="block text-xs text-[#888]">
+                Next article &gt;
+              </span>
               <span className="mt-2 block font-semibold text-black">
                 {olderArticle.name}
               </span>
