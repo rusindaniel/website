@@ -43,7 +43,7 @@ export default function Home() {
           </div>
 
           <a
-            href="/files/note.pdf"
+            href="/files/main.pdf"
             download
             className="mt-9 inline-flex w-full items-center justify-center gap-3 border border-black bg-black px-6 py-4 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-black sm:w-auto"
           >
