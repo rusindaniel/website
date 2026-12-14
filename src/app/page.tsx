@@ -50,9 +50,9 @@ export default function Home() {
             </p>
 
             <p>
-              I keep a notebook of my math ideas, and you can download it under
-              the cover art. I titled it that, and the cover art is shown on the
-              right of this page.
+              I keep a notebook of my math ideas, and you can download it I
+              titled it "Modular and Complex Analysis", and you're free to read
+              it anytime.&nbsp;
               <i className="mx-[-0.1em] rounded-none bg-[#e8e8e8] px-[0.3em] py-[0.05em] font-semibold not-italic text-black [-webkit-box-decoration-break:clone] [box-decoration-break:clone]">
                 I usually update my notebook spontaneously, so don't expect the
                 latest stuff from the download you see.
@@ -69,26 +69,54 @@ export default function Home() {
           </div>
         </section>
 
-        <aside className="flex w-full flex-col gap-6 animate-[rise_0.8s_cubic-bezier(0.16,1,0.3,1)_0.1s_both] min-[801px]:sticky min-[801px]:top-12 min-[801px]:self-start max-[800px]:mx-auto max-[800px]:max-w-95">
+        <aside className="flex w-full flex-col gap-5 animate-[rise_0.8s_cubic-bezier(0.16,1,0.3,1)_0.1s_both] min-[801px]:sticky min-[801px]:top-12 min-[801px]:self-start max-[800px]:mx-auto max-[800px]:max-w-95">
           <figure className="relative isolate">
             <div className="absolute inset-0 -z-10 translate-x-2 translate-y-2 bg-black" />
 
-            <img
-              src="/files/cov.png"
-              alt="Notebook cover"
-              loading="eager"
-              decoding="async"
-              className="block h-auto w-full border border-black bg-white transition-transform duration-300 ease-out hover:-translate-x-1 hover:-translate-y-1"
-            />
+            <div className="relative overflow-hidden border border-black bg-[#e8e8e8]">
+              <img
+                src="/viz.png"
+                alt="Photo"
+                loading="eager"
+                decoding="async"
+                className="block aspect-4/5 h-auto w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.02]"
+              />
+            </div>
+
+            <figcaption className="mt-3 flex items-center justify-between text-xs font-medium tracking-wide text-[#777]">
+              <span></span>
+              <span>Svalyava, Zakkarpatska Oblast, Ukraine</span>
+            </figcaption>
           </figure>
 
-          <a
-            href="/files/note.pdf"
-            download
-            className="flex w-full items-center justify-center border border-black bg-black px-5 py-4 text-center text-sm font-semibold leading-snug text-white transition-colors duration-200 hover:bg-white hover:text-black active:translate-y-0.5"
-          >
-            Download "Modular And Complex Analysis"
-          </a>
+          <div className="border-t border-[#d0d0d0] pt-5">
+            <div className="flex items-center justify-between text-sm">
+              <span className="font-semibold text-black">Currently</span>
+              <span className="text-[#999]">2026::2011</span>
+            </div>
+
+            <div className="mt-4 space-y-3 text-sm text-[#555]">
+              <div className="flex items-center justify-between gap-4">
+                <span>Working on</span>
+                <span className="font-medium text-black">Mathematics</span>
+              </div>
+
+              <div className="flex items-center justify-between gap-4">
+                <span>Building</span>
+                <span className="font-medium text-black">Software</span>
+              </div>
+
+              <div className="flex items-center justify-between gap-4">
+                <span>Learning</span>
+                <span className="font-medium text-black">Math, CS, Chess</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between border-t border-[#d0d0d0] pt-4 text-[11px] font-medium tracking-[0.15em] text-[#999]">
+            <span>Rusin Danilo</span>
+            <span>RD</span>
+          </div>
         </aside>
       </div>
     </main>

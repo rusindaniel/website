@@ -20,6 +20,14 @@ export default function Footer() {
             Blog
           </Link>
 
+          <Link href="/notebook" className="transition-colors hover:text-black">
+            Notebook
+          </Link>
+
+          <Link href="/gallery" className="transition-colors hover:text-black">
+            Gallery
+          </Link>
+
           <a
             href="https://github.com/rusindaniel"
             target="_blank"
