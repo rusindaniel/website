@@ -28,6 +28,10 @@ export default function Footer() {
             Gallery
           </Link>
 
+          <Link href="/projects" className="transition-colors hover:text-black">
+            Projects
+          </Link>
+
           <a
             href="https://github.com/rusindaniel"
             target="_blank"

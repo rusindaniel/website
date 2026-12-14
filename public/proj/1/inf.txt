@@ -1,0 +1,3 @@
+n:"ellipticlib"
+d:"C Library and CLI for working with elliptic curves."
+l:"[https://github.com/rusindaniel/ellipticlib](https://github.com/rusindaniel/ellipticlib)"
