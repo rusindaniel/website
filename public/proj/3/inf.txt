@@ -1,0 +1,3 @@
+n:"fprimer"
+d:"Program to check if a number's prime using BPSW, Miller Rabin and the Strong Lucas test."
+l:"[https://github.com/rusindaniel/fprimer](https://github.com/rusindaniel/fprimer)"

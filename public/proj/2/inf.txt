@@ -1,0 +1,3 @@
+n:"deslant"
+d:"A simple chess engine with a GUI."
+l:"[https://github.com/rusindaniel/deslant](https://github.com/rusindaniel/deslant)"
